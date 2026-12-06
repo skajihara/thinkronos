@@ -65,7 +65,7 @@ services:
 
   # 監視（ログ・メトリクス・トレース）。匿名で Admin になるため 127.0.0.1 にだけ公開する（docs/observability.md）
   lgtm:
-    image: grafana/otel-lgtm:0.41.1
+    image: grafana/otel-lgtm:0.41.2
     ports:
       - "127.0.0.1:${GRAFANA_PORT:-3000}:3000"
       - "127.0.0.1:${OTLP_GRPC_PORT:-4317}:4317"
